@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-shioaji"
+name = "iflow-mcp_mcp-server-shioaji"
 version = "0.1.0"
 description = "MCP server for interacting with Shioaji trading API"
 readme = "README.md"
@@ -16,6 +16,9 @@ dependencies = [
 
 [project.scripts]
 mcp-server-shioaji = "mcp_server_shioaji:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_shioaji"]
 
 [build-system]
 requires = ["hatchling"]
